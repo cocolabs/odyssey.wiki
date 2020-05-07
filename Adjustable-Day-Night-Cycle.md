@@ -1,16 +1,20 @@
 By default, the total duration of Minecraft's day and night is 20 minutes real time (RT).
 
-Odyssey allows you to change the length of the day/night cycle; 
+Odyssey allows you to change the length of the day/night cycle;
 
+&nbsp;
 
-To do this, navigate to your Minecraft installation folder. 
+* To do this, navigate to your Minecraft installation folder. 
 
-(e.g. C:\Users\YourUserName\AppData\Roaming\.minecraft); then open the folder titled 'config'.
+  (e.g. C:\Users\YourUserName\AppData\Roaming\.minecraft)
 
+* Then open the folder titled 'config'.
 
-Once inside the config folder, open the file named 'odyssey-client.toml' with a text editor (e.g. Notepad++).
+* Once inside the folder, open the file named 'odyssey-client.toml' with a text editor (e.g. Notepad++).
 
+* To alter the day/night cycles duration enter a new value where it says 'timeCycleSpeed = -12'; negative values will 
+  increase the cycle's duration by slowing down the time; positive values will do the opposite.
 
-Inside the file you can change the time multiplier for the day/night cycle; negative values increase the duration; while positive values decrease it.
+  Note that that value is a multiple; in other words, a value of -5 will make the day/night cycle 5x longer than normal.
 
-(e.g. Entering '-10' will make the cycle 10 times slower; meaning that a day/night cycle will take 3hrs 20min RT)
+  
