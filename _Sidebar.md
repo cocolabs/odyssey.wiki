@@ -1,16 +1,16 @@
 **Setup**
 
-* [Installation](url)
+* [Installation](https://github.com/yooksi/Odyssey/wiki/Installation)
 
 **Core Mechanics**
 
-* [Hydration]
-* [Saturation]
-* [Stamina]
-* [Health]
-* [Temperature]
-* [Day/Night Cycle]
+* [Hydration]()
+* [Saturation]()
+* [Stamina]()
+* [Health]()
+* [Temperature]()
+* [Day/Night Cycle](https://github.com/yooksi/Odyssey/wiki/Day-Night-Cycle)
 
 **Entities**
 
-* [Camel]
+* [Camel](https://github.com/yooksi/Odyssey/wiki/Camel)
