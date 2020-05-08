@@ -1,6 +1,6 @@
 **Setup**
 
-* [Installation]
+* [Installation](url)
 
 **Core Mechanics**
 
