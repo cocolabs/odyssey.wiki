@@ -13,6 +13,9 @@ R-clicking a tamed camel will make it sit and stay at its position; doing so aga
 *[To be implemented]
 **When a tamed camel is sitting, you are able to access its equipment inventory by pressing shift + R-click. Placing a carpet inside its equipment slot will allow the camel to be ridden, and will allow access to its general inventory**
 
+**Press alt + R-click to ride the camel; and ctrl + R-click to access its general inventory.**
+
+
 #### General Behaviour
 
 An untamed camel will wander across the land, occasionally stopping to eat some grass or drink some water if some is nearby. 
