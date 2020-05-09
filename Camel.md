@@ -11,7 +11,7 @@ The camel can be quite slow at times, so you may find it being left behind. To a
 R-clicking a tamed camel will make it sit and stay at its position; doing so again will cause the camel to stand back up again and continue following.
 
 *[To be implemented]
-**When a tamed camel is sitting, you are able to access its equipment inventory by pressing shift + R-click. Placing a saddle inside its equipment slot will allow the camel to be ridden, and will allow assess to its general inventory**
+**When a tamed camel is sitting, you are able to access its equipment inventory by pressing shift + R-click. Placing a carpet inside its equipment slot will allow the camel to be ridden, and will allow assess to its general inventory**
 
 #### General Behaviour
 
