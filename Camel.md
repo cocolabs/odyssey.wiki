@@ -13,7 +13,12 @@ R-clicking a tamed camel will make it sit and stay at its position; doing so aga
 *[To be implemented]
 **When a tamed camel is sitting, you are able to access its equipment inventory by pressing shift + R-click. Placing a carpet inside its equipment slot will allow the camel to be ridden, and will allow access to its general inventory**
 
-**Press alt + R-click to ride the camel; and ctrl + R-click to access its general inventory.**
+**When it is sitting, press alt + R-click to ride the camel; or ctrl + R-click to access its general inventory. Pressing Esc will dismount/exit the inventory.**
+
+
+#### Breeding
+
+In order to place two camels into the 'love' state, so that they can produce a baby, you simply need to shift + R-click them with a hay bale in hand when they are standing.
 
 
 #### General Behaviour
@@ -21,3 +26,4 @@ R-clicking a tamed camel will make it sit and stay at its position; doing so aga
 An untamed camel will wander across the land, occasionally stopping to eat some grass or drink some water if some is nearby. 
 
 When attacked, it will spit at its assailant much like the llama.
+
